@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "data_version": 1796047124,
-  "generated_at": "2026-11-30T13:58:44+00:00",
+  "data_version": 1796297191,
+  "generated_at": "2026-12-03T11:26:31+00:00",
   "hero_count": 134,
   "matchups": {
     "url": "https://raw.githubusercontent.com/Tasneem-Qureshi/app-static-data/main/matchups.json",
-    "sha256": "63adb2f33300dea23ac296c0acbd3a61747ffe138a5444c2d14318ae698190a3",
-    "bytes": 1222312
+    "sha256": "12110a3ced760edcf21019c53baa1dc8be0a4813df2d5abb8752ef551d349133",
+    "bytes": 1222272
   },
   "templates": {
     "url": "https://raw.githubusercontent.com/Tasneem-Qureshi/app-static-data/main/templates.zip",
-    "sha256": "aa1a6dd827a4fcc6bcb91bd4272a924f44c5a9bcf3f8d61f33d54211529f6f74",
+    "sha256": "1d5057a8237f1a5e7c0856029d7c04b3da827dceda04e3c2a274cded7323fe1e",
     "bytes": 7120575
   },
-  "ed25519_sig": "VFhUXgo9fFa5Hi1ov/LuC/wF9bGzU1Oqm3I+Q5oMIayXRhheqcwIGitRQp2T+knem5VRJBd3ifPkmiIUgSxVCw=="
+  "ed25519_sig": "FkaGPz4Q1cfPBGAtKu8oLtePtlH6/nn7hjI3Fj45w3SpqhekB5BFs1urpCg9Ul0ldyn1CFk5m+NxDcL5CiNQDQ=="
 }
