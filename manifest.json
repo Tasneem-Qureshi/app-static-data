@@ -12,5 +12,6 @@
     "url": "https://raw.githubusercontent.com/Tasneem-Qureshi/app-static-data/main/templates.zip",
     "sha256": "aa1a6dd827a4fcc6bcb91bd4272a924f44c5a9bcf3f8d61f33d54211529f6f74",
     "bytes": 7120575
-  }
+  },
+  "ed25519_sig": "VFhUXgo9fFa5Hi1ov/LuC/wF9bGzU1Oqm3I+Q5oMIayXRhheqcwIGitRQp2T+knem5VRJBd3ifPkmiIUgSxVCw=="
 }
