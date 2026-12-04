@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T11:26:31+00:00",
-  "data_version": 1796297191,
+  "generated_at": "2026-12-04T04:30:04+00:00",
+  "data_version": 1796358604,
   "sources": [
     "fandom",
     "gms",
@@ -54,7 +54,7 @@
         {
           "hero_id": "silvanna",
           "role": "EXP",
-          "edge_score": 4.59,
+          "edge_score": 4.51,
           "reason": "picks the moment the fight starts, and it is never Aamon's.",
           "confidence": "ranked",
           "sources": [
@@ -76,7 +76,7 @@
         {
           "hero_id": "hayabusa",
           "role": "JUNGLE",
-          "edge_score": 4.16,
+          "edge_score": 4.18,
           "reason": "catches Aamon out of position and ends it there.",
           "confidence": "ranked",
           "sources": [
@@ -630,7 +630,7 @@
         {
           "hero_id": "karina",
           "role": "JUNGLE",
-          "edge_score": 4.15,
+          "edge_score": 4.19,
           "reason": "cleans up the moment Aldous drops below half.",
           "confidence": "ranked",
           "sources": [
@@ -974,17 +974,6 @@
           ]
         },
         {
-          "hero_id": "edith",
-          "role": "EXP",
-          "edge_score": 4.51,
-          "reason": "Edith's burst window opens on Alice the moment they step up to deal damage.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "cici",
           "role": "EXP",
           "edge_score": 4.44,
@@ -992,6 +981,17 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
+          ]
+        },
+        {
+          "hero_id": "edith",
+          "role": "EXP",
+          "edge_score": 4.43,
+          "reason": "Edith's burst window opens on Alice the moment they step up to deal damage.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
           ]
         },
         {
@@ -1227,7 +1227,7 @@
         {
           "hero_id": "valir",
           "role": "MID",
-          "edge_score": 4.32,
+          "edge_score": 4.3,
           "reason": "out-damages Alpha without ever entering its range.",
           "confidence": "ranked",
           "sources": [
@@ -1497,10 +1497,10 @@
       "portrait_file": "templates/alucard.png",
       "counters": [
         {
-          "hero_id": "khufra",
-          "role": "ROAM",
-          "edge_score": 4.59,
-          "reason": "Khufra's crowd control locks down Alucard's mobility before they can dive or reset.",
+          "hero_id": "barats",
+          "role": "EXP",
+          "edge_score": 4.55,
+          "reason": "Barats can chain-stun Alucard, cancelling the dashes Alucard relies on to get in and out.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -1508,10 +1508,10 @@
           ]
         },
         {
-          "hero_id": "barats",
-          "role": "EXP",
+          "hero_id": "khufra",
+          "role": "ROAM",
           "edge_score": 4.55,
-          "reason": "Barats can chain-stun Alucard, cancelling the dashes Alucard relies on to get in and out.",
+          "reason": "Khufra's crowd control locks down Alucard's mobility before they can dive or reset.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -2165,7 +2165,7 @@
         {
           "hero_id": "baxia",
           "role": "JUNGLE",
-          "edge_score": 3.48,
+          "edge_score": 3.4,
           "reason": "out-damages Argus in a straight trade.",
           "confidence": "ranked",
           "sources": [
@@ -2371,19 +2371,8 @@
         {
           "hero_id": "zhask",
           "role": "MID",
-          "edge_score": 4.15,
+          "edge_score": 4.19,
           "reason": "out-damages Arlott without ever entering its range.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "argus",
-          "role": "EXP",
-          "edge_score": 4.07,
-          "reason": "charges in and denies Arlott the distance it wants.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -2395,6 +2384,17 @@
           "role": "EXP",
           "edge_score": 4.07,
           "reason": "Lukas's sustain outlasts Arlott's burst and wins extended trades.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
+          "hero_id": "argus",
+          "role": "EXP",
+          "edge_score": 4.03,
+          "reason": "charges in and denies Arlott the distance it wants.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -2673,16 +2673,6 @@
           ]
         },
         {
-          "hero_id": "valentina",
-          "role": "MID",
-          "edge_score": 5.0,
-          "reason": "Valentina wins the matchup against Atlas in ranked data.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub"
-          ]
-        },
-        {
           "hero_id": "wanwan",
           "role": "GOLD",
           "edge_score": 5.0,
@@ -2693,9 +2683,19 @@
           ]
         },
         {
+          "hero_id": "ling",
+          "role": "JUNGLE",
+          "edge_score": 4.92,
+          "reason": "Ling wins the matchup against Atlas in ranked data.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub"
+          ]
+        },
+        {
           "hero_id": "alice",
           "role": "EXP",
-          "edge_score": 4.75,
+          "edge_score": 4.87,
           "reason": "soaks the combo and heals back through Atlas's damage.",
           "confidence": "ranked",
           "sources": [
@@ -2724,10 +2724,10 @@
           ]
         },
         {
-          "hero_id": "ling",
-          "role": "JUNGLE",
-          "edge_score": 4.35,
-          "reason": "follows Atlas through the escape and finishes the kill.",
+          "hero_id": "valentina",
+          "role": "MID",
+          "edge_score": 4.39,
+          "reason": "deletes Atlas from range before the gap ever closes.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -2998,6 +2998,17 @@
           ]
         },
         {
+          "hero_id": "yve",
+          "role": "MID",
+          "edge_score": 3.79,
+          "reason": "Yve chips Aulus from range, winning the lane before Aulus gets going.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "lukas",
           "role": "EXP",
           "edge_score": 3.75,
@@ -3028,13 +3039,12 @@
           ]
         },
         {
-          "hero_id": "yve",
-          "role": "MID",
-          "edge_score": 3.75,
-          "reason": "Yve chips Aulus from range, winning the lane before Aulus gets going.",
+          "hero_id": "angela",
+          "role": "ROAM",
+          "edge_score": 3.72,
+          "reason": "absorbs Aulus's combo and survives the trade.",
           "confidence": "ranked",
           "sources": [
-            "mlbbhub",
             "mlbbio"
           ]
         },
@@ -3046,16 +3056,6 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
-          ]
-        },
-        {
-          "hero_id": "angela",
-          "role": "ROAM",
-          "edge_score": 3.64,
-          "reason": "absorbs Aulus's combo and survives the trade.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbio"
           ]
         },
         {
@@ -3526,7 +3526,7 @@
         {
           "hero_id": "karina",
           "role": "JUNGLE",
-          "edge_score": 4.15,
+          "edge_score": 4.11,
           "reason": "cleans up the moment Badang drops below half.",
           "confidence": "ranked",
           "sources": [
@@ -4013,8 +4013,18 @@
         {
           "hero_id": "ruby",
           "role": "EXP",
-          "edge_score": 3.48,
+          "edge_score": 3.64,
           "reason": "outlasts Ruby through sustained damage.",
+          "confidence": "derived",
+          "sources": [
+            "mlbbio"
+          ]
+        },
+        {
+          "hero_id": "tigreal",
+          "role": "ROAM",
+          "edge_score": 3.64,
+          "reason": "wins the straight damage trade against Tigreal.",
           "confidence": "derived",
           "sources": [
             "mlbbio"
@@ -4154,7 +4164,7 @@
         {
           "hero_id": "atlas",
           "role": "ROAM",
-          "edge_score": 3.67,
+          "edge_score": 3.63,
           "reason": "locks Bane down long enough for the team to answer.",
           "confidence": "ranked",
           "sources": [
@@ -4383,7 +4393,7 @@
         {
           "hero_id": "yve",
           "role": "MID",
-          "edge_score": 4.51,
+          "edge_score": 4.55,
           "reason": "Yve's poke wears Barats down before they can engage.",
           "confidence": "ranked",
           "sources": [
@@ -4747,7 +4757,7 @@
         {
           "hero_id": "lesley",
           "role": "GOLD",
-          "edge_score": 3.6,
+          "edge_score": 3.68,
           "reason": "out-trades Baxia from attack range once the items land.",
           "confidence": "ranked",
           "sources": [
@@ -4859,6 +4869,16 @@
           ]
         },
         {
+          "hero_id": "claude",
+          "role": "GOLD",
+          "edge_score": 3.96,
+          "reason": "out-damages Claude in a straight trade.",
+          "confidence": "derived",
+          "sources": [
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "minsitthar",
           "role": "EXP",
           "edge_score": 3.96,
@@ -4871,18 +4891,8 @@
         {
           "hero_id": "freya",
           "role": "EXP",
-          "edge_score": 3.88,
-          "reason": "out-damages Freya in a straight trade.",
-          "confidence": "derived",
-          "sources": [
-            "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "claude",
-          "role": "GOLD",
           "edge_score": 3.8,
-          "reason": "out-damages Claude in a straight trade.",
+          "reason": "out-damages Freya in a straight trade.",
           "confidence": "derived",
           "sources": [
             "mlbbio"
@@ -5526,7 +5536,7 @@
         {
           "hero_id": "mathilda",
           "role": "ROAM",
-          "edge_score": 4.55,
+          "edge_score": 4.39,
           "reason": "peels the target Benedetta came for.",
           "confidence": "ranked",
           "sources": [
@@ -5750,13 +5760,13 @@
           ]
         },
         {
-          "hero_id": "dyrroth",
+          "hero_id": "thamuz",
           "role": "EXP",
           "edge_score": 3.8,
-          "reason": "catches Dyrroth out of position and ends it there.",
-          "confidence": "derived",
+          "reason": "Benedetta wins the matchup against Thamuz in ranked data.",
+          "confidence": "ranked",
           "sources": [
-            "mlbbio"
+            "mlbbhub"
           ]
         }
       ],
@@ -5892,7 +5902,7 @@
         {
           "hero_id": "khufra",
           "role": "ROAM",
-          "edge_score": 3.59,
+          "edge_score": 3.67,
           "reason": "opens the fight on its own terms and drags Brody into it.",
           "confidence": "ranked",
           "sources": [
@@ -6073,7 +6083,7 @@
         {
           "hero_id": "lesley",
           "role": "GOLD",
-          "edge_score": 4.95,
+          "edge_score": 4.91,
           "reason": "Lesley's burst window opens on Bruno the moment they step up to deal damage.",
           "confidence": "ranked",
           "sources": [
@@ -6289,7 +6299,7 @@
         {
           "hero_id": "joy",
           "role": "JUNGLE",
-          "edge_score": 3.8,
+          "edge_score": 3.72,
           "reason": "out-trades Joy from attack range once the items land.",
           "confidence": "derived",
           "sources": [
@@ -6383,7 +6393,7 @@
         {
           "hero_id": "lesley",
           "role": "GOLD",
-          "edge_score": 4.03,
+          "edge_score": 4.07,
           "reason": "out-trades Carmilla from attack range once the items land.",
           "confidence": "ranked",
           "sources": [
@@ -6994,6 +7004,16 @@
           ]
         },
         {
+          "hero_id": "popol_and_kupa",
+          "role": "JUNGLE",
+          "edge_score": 3.96,
+          "reason": "out-trades Chang'e from attack range once the items land.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "claude",
           "role": "GOLD",
           "edge_score": 3.91,
@@ -7001,16 +7021,6 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "popol_and_kupa",
-          "role": "JUNGLE",
-          "edge_score": 3.88,
-          "reason": "out-trades Chang'e from attack range once the items land.",
-          "confidence": "ranked",
-          "sources": [
             "mlbbio"
           ]
         },
@@ -7221,16 +7231,6 @@
           ]
         },
         {
-          "hero_id": "baxia",
-          "role": "JUNGLE",
-          "edge_score": 5.0,
-          "reason": "Baxia wins the matchup against Chip in ranked data.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub"
-          ]
-        },
-        {
           "hero_id": "marcel",
           "role": "ROAM",
           "edge_score": 5.0,
@@ -7251,6 +7251,17 @@
           ]
         },
         {
+          "hero_id": "baxia",
+          "role": "JUNGLE",
+          "edge_score": 4.55,
+          "reason": "out-damages Chip in a straight trade.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "carmilla",
           "role": "ROAM",
           "edge_score": 4.47,
@@ -7264,12 +7275,11 @@
         {
           "hero_id": "balmond",
           "role": "JUNGLE",
-          "edge_score": 4.07,
-          "reason": "grinds the duel out and heals through Chip's poke.",
+          "edge_score": 4.04,
+          "reason": "Balmond wins the matchup against Chip in ranked data.",
           "confidence": "ranked",
           "sources": [
-            "mlbbhub",
-            "mlbbio"
+            "mlbbhub"
           ]
         },
         {
@@ -7283,12 +7293,13 @@
           ]
         },
         {
-          "hero_id": "hanabi",
-          "role": "GOLD",
-          "edge_score": 3.32,
-          "reason": "closes out fights Chip tried to survive.",
+          "hero_id": "yve",
+          "role": "MID",
+          "edge_score": 3.1,
+          "reason": "Yve chips Chip from range, winning the lane before Chip gets going.",
           "confidence": "ranked",
           "sources": [
+            "mlbbhub",
             "mlbbio"
           ]
         },
@@ -7357,7 +7368,7 @@
         {
           "hero_id": "zilong",
           "role": "EXP",
-          "edge_score": 4.28,
+          "edge_score": 4.36,
           "reason": "interrupts Zilong's combo at the moment it commits.",
           "confidence": "derived",
           "sources": [
@@ -7415,16 +7426,6 @@
           ]
         },
         {
-          "hero_id": "layla",
-          "role": "GOLD",
-          "edge_score": 3.72,
-          "reason": "chains hard crowd control before Layla can commit.",
-          "confidence": "derived",
-          "sources": [
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "nolan",
           "role": "JUNGLE",
           "edge_score": 3.72,
@@ -7449,6 +7450,16 @@
           "role": "JUNGLE",
           "edge_score": 3.32,
           "reason": "chains hard crowd control before Gusion can commit.",
+          "confidence": "derived",
+          "sources": [
+            "mlbbio"
+          ]
+        },
+        {
+          "hero_id": "hirara",
+          "role": "JUNGLE",
+          "edge_score": 3.16,
+          "reason": "interrupts Hirara's combo at the moment it commits.",
           "confidence": "derived",
           "sources": [
             "mlbbio"
@@ -7535,16 +7546,6 @@
           ]
         },
         {
-          "hero_id": "chip",
-          "role": "ROAM",
-          "edge_score": 3.88,
-          "reason": "Chip's hard CC pins Chou in place, denying the resets that make Chou slippery.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub"
-          ]
-        },
-        {
           "hero_id": "martis",
           "role": "JUNGLE",
           "edge_score": 3.75,
@@ -7562,6 +7563,17 @@
           "confidence": "derived",
           "sources": [
             "mlcounter"
+          ]
+        },
+        {
+          "hero_id": "chip",
+          "role": "ROAM",
+          "edge_score": 3.63,
+          "reason": "Chip's hard CC pins Chou in place, denying the resets that make Chou slippery.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
           ]
         },
         {
@@ -7708,6 +7720,16 @@
           ]
         },
         {
+          "hero_id": "obsidia",
+          "role": "GOLD",
+          "edge_score": 4.0,
+          "reason": "Chou wins the matchup against Obsidia in ranked data.",
+          "confidence": "derived",
+          "sources": [
+            "mlcounter"
+          ]
+        },
+        {
           "hero_id": "vale",
           "role": "MID",
           "edge_score": 4.0,
@@ -7735,16 +7757,6 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
-          ]
-        },
-        {
-          "hero_id": "arlott",
-          "role": "EXP",
-          "edge_score": 3.75,
-          "reason": "Chou wins the matchup against Arlott in ranked data.",
-          "confidence": "derived",
-          "sources": [
-            "mlcounter"
           ]
         }
       ],
@@ -8009,6 +8021,16 @@
           ]
         },
         {
+          "hero_id": "lancelot",
+          "role": "JUNGLE",
+          "edge_score": 3.48,
+          "reason": "grinds the duel out and heals through Lancelot's poke.",
+          "confidence": "derived",
+          "sources": [
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "alpha",
           "role": "JUNGLE",
           "edge_score": 3.25,
@@ -8086,7 +8108,7 @@
         {
           "hero_id": "aamon",
           "role": "JUNGLE",
-          "edge_score": 4.59,
+          "edge_score": 4.55,
           "reason": "follows Claude through the escape and finishes the kill.",
           "confidence": "ranked",
           "sources": [
@@ -8128,7 +8150,7 @@
         {
           "hero_id": "baxia",
           "role": "JUNGLE",
-          "edge_score": 3.8,
+          "edge_score": 3.96,
           "reason": "out-damages Claude in a straight trade.",
           "confidence": "ranked",
           "sources": [
@@ -8158,7 +8180,7 @@
         {
           "hero_id": "natalia",
           "role": "JUNGLE",
-          "edge_score": 3.67,
+          "edge_score": 3.59,
           "reason": "cleans up the moment Claude drops below half.",
           "confidence": "ranked",
           "sources": [
@@ -8281,8 +8303,8 @@
         {
           "hero_id": "yu_zhong",
           "role": "EXP",
-          "edge_score": 3.48,
-          "reason": "out-trades Yu Zhong from attack range once the items land.",
+          "edge_score": 3.32,
+          "reason": "keeps damage on Yu Zhong all the way through the retreat.",
           "confidence": "derived",
           "sources": [
             "mlbbio"
@@ -8653,7 +8675,7 @@
         {
           "hero_id": "ixia",
           "role": "GOLD",
-          "edge_score": 4.59,
+          "edge_score": 4.63,
           "reason": "closes out fights Cyclops tried to survive.",
           "confidence": "ranked",
           "sources": [
@@ -8951,7 +8973,7 @@
         {
           "hero_id": "sun",
           "role": "EXP",
-          "edge_score": 4.63,
+          "edge_score": 4.59,
           "reason": "wins the straight damage trade against Diggie.",
           "confidence": "ranked",
           "sources": [
@@ -9367,16 +9389,6 @@
           ]
         },
         {
-          "hero_id": "benedetta",
-          "role": "EXP",
-          "edge_score": 3.8,
-          "reason": "catches Dyrroth out of position and ends it there.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "johnson",
           "role": "ROAM",
           "edge_score": 3.8,
@@ -9394,6 +9406,16 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
+          ]
+        },
+        {
+          "hero_id": "benedetta",
+          "role": "EXP",
+          "edge_score": 3.72,
+          "reason": "catches Dyrroth out of position and ends it there.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
           ]
         },
         {
@@ -9657,16 +9679,6 @@
           ]
         },
         {
-          "hero_id": "layla",
-          "role": "GOLD",
-          "edge_score": 4.04,
-          "reason": "punishes Edith the moment it drops low.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "martis",
           "role": "JUNGLE",
           "edge_score": 4.0,
@@ -9677,9 +9689,19 @@
           ]
         },
         {
+          "hero_id": "layla",
+          "role": "GOLD",
+          "edge_score": 3.96,
+          "reason": "punishes Edith the moment it drops low.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "karina",
           "role": "JUNGLE",
-          "edge_score": 3.95,
+          "edge_score": 3.91,
           "reason": "cleans up the moment Edith drops below half.",
           "confidence": "ranked",
           "sources": [
@@ -9728,16 +9750,6 @@
           ]
         },
         {
-          "hero_id": "baxia",
-          "role": "JUNGLE",
-          "edge_score": 3.32,
-          "reason": "out-damages Edith in a straight trade.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "minsitthar",
           "role": "EXP",
           "edge_score": 3.25,
@@ -9745,6 +9757,16 @@
           "confidence": "community",
           "sources": [
             "mlcounter"
+          ]
+        },
+        {
+          "hero_id": "baxia",
+          "role": "JUNGLE",
+          "edge_score": 3.24,
+          "reason": "out-damages Edith in a straight trade.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
           ]
         },
         {
@@ -9938,7 +9960,7 @@
         {
           "hero_id": "natan",
           "role": "GOLD",
-          "edge_score": 4.51,
+          "edge_score": 4.55,
           "reason": "Natan's burst can delete Esmeralda before they deal damage in a fight.",
           "confidence": "ranked",
           "sources": [
@@ -9959,7 +9981,7 @@
         {
           "hero_id": "lunox",
           "role": "MID",
-          "edge_score": 4.37,
+          "edge_score": 4.35,
           "reason": "Lunox's burst window opens on Esmeralda the moment they step up to deal damage.",
           "confidence": "ranked",
           "sources": [
@@ -10637,7 +10659,7 @@
         {
           "hero_id": "zilong",
           "role": "EXP",
-          "edge_score": 4.36,
+          "edge_score": 4.44,
           "reason": "shapes the fight from range and denies Zilong an entry.",
           "confidence": "derived",
           "sources": [
@@ -10825,7 +10847,7 @@
         {
           "hero_id": "zilong",
           "role": "EXP",
-          "edge_score": 4.23,
+          "edge_score": 4.27,
           "reason": "stays on Fanny once the trade begins.",
           "confidence": "ranked",
           "sources": [
@@ -10836,7 +10858,7 @@
         {
           "hero_id": "franco",
           "role": "ROAM",
-          "edge_score": 4.21,
+          "edge_score": 4.24,
           "reason": "walls off the ground Fanny needs to work.",
           "confidence": "ranked",
           "sources": [
@@ -11110,6 +11132,16 @@
           ]
         },
         {
+          "hero_id": "edith",
+          "role": "EXP",
+          "edge_score": 4.92,
+          "reason": "Edith's burst window opens on Faramis the moment they step up to deal damage.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub"
+          ]
+        },
+        {
           "hero_id": "lolita",
           "role": "ROAM",
           "edge_score": 4.6,
@@ -11131,10 +11163,10 @@
           ]
         },
         {
-          "hero_id": "edith",
+          "hero_id": "alice",
           "role": "EXP",
-          "edge_score": 4.35,
-          "reason": "Edith's burst window opens on Faramis the moment they step up to deal damage.",
+          "edge_score": 4.23,
+          "reason": "soaks the combo and heals back through Faramis's damage.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -11144,19 +11176,8 @@
         {
           "hero_id": "julian",
           "role": "JUNGLE",
-          "edge_score": 4.27,
-          "reason": "follows Faramis through the escape and finishes the kill.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "alice",
-          "role": "EXP",
           "edge_score": 4.23,
-          "reason": "soaks the combo and heals back through Faramis's damage.",
+          "reason": "follows Faramis through the escape and finishes the kill.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -11214,13 +11235,13 @@
           ]
         },
         {
-          "hero_id": "akai",
+          "hero_id": "floryn",
           "role": "ROAM",
-          "edge_score": 3.0,
-          "reason": "Akai wins the matchup against Faramis in ranked data.",
-          "confidence": "community",
+          "edge_score": 3.48,
+          "reason": "whittles Faramis down from outside its threat range.",
+          "confidence": "ranked",
           "sources": [
-            "mlcounter"
+            "mlbbio"
           ]
         }
       ],
@@ -11401,10 +11422,10 @@
           ]
         },
         {
-          "hero_id": "franco",
-          "role": "ROAM",
+          "hero_id": "silvanna",
+          "role": "EXP",
           "edge_score": 4.51,
-          "reason": "walls off the ground Floryn needs to work.",
+          "reason": "picks the moment the fight starts, and it is never Floryn's.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -11412,10 +11433,10 @@
           ]
         },
         {
-          "hero_id": "silvanna",
-          "role": "EXP",
+          "hero_id": "franco",
+          "role": "ROAM",
           "edge_score": 4.47,
-          "reason": "picks the moment the fight starts, and it is never Floryn's.",
+          "reason": "walls off the ground Floryn needs to work.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -11606,13 +11627,13 @@
           ]
         },
         {
-          "hero_id": "popol_and_kupa",
-          "role": "JUNGLE",
-          "edge_score": 3.25,
-          "reason": "Floryn wins the matchup against Popol and Kupa in ranked data.",
-          "confidence": "community",
+          "hero_id": "faramis",
+          "role": "MID",
+          "edge_score": 3.48,
+          "reason": "whittles Faramis down from outside its threat range.",
+          "confidence": "derived",
           "sources": [
-            "mlcounter"
+            "mlbbio"
           ]
         }
       ],
@@ -11737,7 +11758,7 @@
         {
           "hero_id": "popol_and_kupa",
           "role": "JUNGLE",
-          "edge_score": 3.24,
+          "edge_score": 3.32,
           "reason": "out-trades Franco from attack range once the items land.",
           "confidence": "ranked",
           "sources": [
@@ -11961,6 +11982,17 @@
           ]
         },
         {
+          "hero_id": "gord",
+          "role": "MID",
+          "edge_score": 4.47,
+          "reason": "Gord chips Fredrinn from range, winning the lane before Fredrinn gets going.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "valir",
           "role": "MID",
           "edge_score": 4.4,
@@ -11969,17 +12001,6 @@
           "sources": [
             "mlbbhub",
             "mlcounter"
-          ]
-        },
-        {
-          "hero_id": "gord",
-          "role": "MID",
-          "edge_score": 4.39,
-          "reason": "Gord chips Fredrinn from range, winning the lane before Fredrinn gets going.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
           ]
         },
         {
@@ -12272,21 +12293,11 @@
         {
           "hero_id": "edith",
           "role": "EXP",
-          "edge_score": 4.03,
+          "edge_score": 3.99,
           "reason": "walls off the ground Freya needs to work.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "baxia",
-          "role": "JUNGLE",
-          "edge_score": 3.88,
-          "reason": "out-damages Freya in a straight trade.",
-          "confidence": "ranked",
-          "sources": [
             "mlbbio"
           ]
         },
@@ -12298,6 +12309,16 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
+          ]
+        },
+        {
+          "hero_id": "baxia",
+          "role": "JUNGLE",
+          "edge_score": 3.8,
+          "reason": "out-damages Freya in a straight trade.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
           ]
         },
         {
@@ -13188,6 +13209,16 @@
           ]
         },
         {
+          "hero_id": "fanny",
+          "role": "JUNGLE",
+          "edge_score": 3.56,
+          "reason": "cleans up the moment Gord drops below half.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "angela",
           "role": "ROAM",
           "edge_score": 3.5,
@@ -13212,16 +13243,6 @@
           "role": "GOLD",
           "edge_score": 3.5,
           "reason": "Karrie wins the matchup against Gord in ranked data.",
-          "confidence": "derived",
-          "sources": [
-            "mlcounter"
-          ]
-        },
-        {
-          "hero_id": "lesley",
-          "role": "GOLD",
-          "edge_score": 3.5,
-          "reason": "Lesley wins the matchup against Gord in ranked data.",
           "confidence": "derived",
           "sources": [
             "mlcounter"
@@ -13643,7 +13664,7 @@
         {
           "hero_id": "alice",
           "role": "EXP",
-          "edge_score": 4.63,
+          "edge_score": 4.67,
           "reason": "soaks the combo and heals back through Grock's damage.",
           "confidence": "ranked",
           "sources": [
@@ -13654,7 +13675,7 @@
         {
           "hero_id": "esmeralda",
           "role": "EXP",
-          "edge_score": 4.43,
+          "edge_score": 4.47,
           "reason": "outlasts Grock through sustained damage.",
           "confidence": "ranked",
           "sources": [
@@ -13696,7 +13717,7 @@
         {
           "hero_id": "kaja",
           "role": "ROAM",
-          "edge_score": 3.91,
+          "edge_score": 3.95,
           "reason": "closes the gap and forces Grock to fight without an escape.",
           "confidence": "ranked",
           "sources": [
@@ -13722,16 +13743,6 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
-          ]
-        },
-        {
-          "hero_id": "angela",
-          "role": "ROAM",
-          "edge_score": 3.64,
-          "reason": "peels the target Grock came for.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbio"
           ]
         },
         {
@@ -13762,6 +13773,16 @@
           "confidence": "community",
           "sources": [
             "mlcounter"
+          ]
+        },
+        {
+          "hero_id": "valentina",
+          "role": "MID",
+          "edge_score": 3.0,
+          "reason": "deletes Grock from range before the gap ever closes.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
           ]
         }
       ],
@@ -13903,9 +13924,20 @@
       "portrait_file": "templates/guinevere.png",
       "counters": [
         {
+          "hero_id": "diggie",
+          "role": "ROAM",
+          "edge_score": 4.63,
+          "reason": "Diggie's poke wears Guinevere down before they can engage.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "wanwan",
           "role": "GOLD",
-          "edge_score": 4.51,
+          "edge_score": 4.49,
           "reason": "out-trades Guinevere from attack range once the items land.",
           "confidence": "ranked",
           "sources": [
@@ -13917,19 +13949,8 @@
         {
           "hero_id": "khufra",
           "role": "ROAM",
-          "edge_score": 4.19,
+          "edge_score": 4.11,
           "reason": "locks Guinevere down long enough for the team to answer.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "diggie",
-          "role": "ROAM",
-          "edge_score": 4.15,
-          "reason": "Diggie's poke wears Guinevere down before they can engage.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -13939,12 +13960,11 @@
         {
           "hero_id": "joy",
           "role": "JUNGLE",
-          "edge_score": 4.11,
-          "reason": "follows Guinevere through the escape and finishes the kill.",
+          "edge_score": 4.04,
+          "reason": "Joy wins the matchup against Guinevere in ranked data.",
           "confidence": "ranked",
           "sources": [
-            "mlbbhub",
-            "mlbbio"
+            "mlbbhub"
           ]
         },
         {
@@ -13999,6 +14019,16 @@
           ]
         },
         {
+          "hero_id": "hanabi",
+          "role": "GOLD",
+          "edge_score": 3.16,
+          "reason": "closes out fights Guinevere tried to survive.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "fanny",
           "role": "JUNGLE",
           "edge_score": 3.0,
@@ -14013,16 +14043,6 @@
           "role": "ROAM",
           "edge_score": 2.5,
           "reason": "Belerick heals through Guinevere's combo and grinds them down in a longer fight.",
-          "confidence": "kit",
-          "sources": [
-            "mlbbhub"
-          ]
-        },
-        {
-          "hero_id": "floryn",
-          "role": "ROAM",
-          "edge_score": 2.5,
-          "reason": "Floryn chips Guinevere from range, winning the lane before Guinevere gets going.",
           "confidence": "kit",
           "sources": [
             "mlbbhub"
@@ -14201,7 +14221,7 @@
         {
           "hero_id": "lolita",
           "role": "ROAM",
-          "edge_score": 4.51,
+          "edge_score": 4.49,
           "reason": "Lolita's crowd control locks down Gusion's mobility before they can dive or reset.",
           "confidence": "ranked",
           "sources": [
@@ -14698,16 +14718,6 @@
           ]
         },
         {
-          "hero_id": "chip",
-          "role": "ROAM",
-          "edge_score": 3.32,
-          "reason": "closes out fights Chip tried to survive.",
-          "confidence": "derived",
-          "sources": [
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "johnson",
           "role": "ROAM",
           "edge_score": 3.25,
@@ -14715,6 +14725,16 @@
           "confidence": "community",
           "sources": [
             "mlcounter"
+          ]
+        },
+        {
+          "hero_id": "guinevere",
+          "role": "EXP",
+          "edge_score": 3.16,
+          "reason": "closes out fights Guinevere tried to survive.",
+          "confidence": "derived",
+          "sources": [
+            "mlbbio"
           ]
         },
         {
@@ -15086,6 +15106,17 @@
           ]
         },
         {
+          "hero_id": "karrie",
+          "role": "GOLD",
+          "edge_score": 4.15,
+          "reason": "closes out fights Harith tried to survive.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "phoveus",
           "role": "EXP",
           "edge_score": 4.15,
@@ -15104,17 +15135,6 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
-          ]
-        },
-        {
-          "hero_id": "karrie",
-          "role": "GOLD",
-          "edge_score": 4.11,
-          "reason": "closes out fights Harith tried to survive.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
           ]
         },
         {
@@ -15377,10 +15397,10 @@
           ]
         },
         {
-          "hero_id": "hilda",
-          "role": "ROAM",
-          "edge_score": 4.19,
-          "reason": "Hilda heals through Harley's combo and grinds them down in a longer fight.",
+          "hero_id": "roger",
+          "role": "JUNGLE",
+          "edge_score": 4.31,
+          "reason": "out-trades Harley from attack range once the items land.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -15388,10 +15408,10 @@
           ]
         },
         {
-          "hero_id": "roger",
-          "role": "JUNGLE",
-          "edge_score": 4.11,
-          "reason": "closes out fights Harley tried to survive.",
+          "hero_id": "hilda",
+          "role": "ROAM",
+          "edge_score": 4.27,
+          "reason": "Hilda heals through Harley's combo and grinds them down in a longer fight.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -15409,16 +15429,6 @@
           ]
         },
         {
-          "hero_id": "popol_and_kupa",
-          "role": "JUNGLE",
-          "edge_score": 4.04,
-          "reason": "out-trades Harley from attack range once the items land.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "jawhead",
           "role": "EXP",
           "edge_score": 4.0,
@@ -15426,6 +15436,16 @@
           "confidence": "community",
           "sources": [
             "mlcounter"
+          ]
+        },
+        {
+          "hero_id": "popol_and_kupa",
+          "role": "JUNGLE",
+          "edge_score": 3.88,
+          "reason": "controls the fight and denies Harley a clean entry.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
           ]
         },
         {
@@ -15951,7 +15971,7 @@
         {
           "hero_id": "obsidia",
           "role": "GOLD",
-          "edge_score": 4.79,
+          "edge_score": 4.83,
           "reason": "closes out fights Helcurt tried to survive.",
           "confidence": "ranked",
           "sources": [
@@ -16428,6 +16448,16 @@
           ]
         },
         {
+          "hero_id": "nolan",
+          "role": "JUNGLE",
+          "edge_score": 3.8,
+          "reason": "grinds the duel out and heals through Nolan's poke.",
+          "confidence": "derived",
+          "sources": [
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "karina",
           "role": "JUNGLE",
           "edge_score": 3.75,
@@ -16465,16 +16495,6 @@
           "confidence": "community",
           "sources": [
             "mlcounter"
-          ]
-        },
-        {
-          "hero_id": "guinevere",
-          "role": "EXP",
-          "edge_score": 2.5,
-          "reason": "Hilda heals through Guinevere's combo and grinds them down in a longer fight.",
-          "confidence": "derived",
-          "sources": [
-            "mlbbhub"
           ]
         }
       ],
@@ -16524,7 +16544,7 @@
         {
           "hero_id": "phoveus",
           "role": "EXP",
-          "edge_score": 4.35,
+          "edge_score": 4.23,
           "reason": "Phoveus heals through Hirara's combo and grinds them down in a longer fight.",
           "confidence": "ranked",
           "sources": [
@@ -16533,10 +16553,10 @@
           ]
         },
         {
-          "hero_id": "saber",
-          "role": "JUNGLE",
-          "edge_score": 4.2,
-          "reason": "However, while Hirara is quick and nimble, she is also quite fragile. Against burst Assassins with targeted abilities, such as Saber and Natalia, it can be difficult to predict their attacks and use her 2nd + 1st Combo Skill in time. If she gets caught, she'll be taken down instantly.",
+          "hero_id": "bruno",
+          "role": "GOLD",
+          "edge_score": 3.88,
+          "reason": "Bruno wins the matchup against Hirara in ranked data.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
@@ -16553,6 +16573,17 @@
           ]
         },
         {
+          "hero_id": "saber",
+          "role": "JUNGLE",
+          "edge_score": 3.71,
+          "reason": "However, while Hirara is quick and nimble, she is also quite fragile. Against burst Assassins with targeted abilities, such as Saber and Natalia, it can be difficult to predict their attacks and use her 2nd + 1st Combo Skill in time. If she gets caught, she'll be taken down instantly.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "kalea",
           "role": "ROAM",
           "edge_score": 3.64,
@@ -16560,17 +16591,6 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
-          ]
-        },
-        {
-          "hero_id": "bruno",
-          "role": "GOLD",
-          "edge_score": 3.55,
-          "reason": "out-trades Hirara from attack range once the items land.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
           ]
         },
         {
@@ -16630,7 +16650,7 @@
         {
           "hero_id": "chip",
           "role": "ROAM",
-          "edge_score": 3.24,
+          "edge_score": 3.16,
           "reason": "interrupts Hirara's combo at the moment it commits.",
           "confidence": "ranked",
           "sources": [
@@ -16823,6 +16843,18 @@
           ]
         },
         {
+          "hero_id": "valir",
+          "role": "MID",
+          "edge_score": 4.38,
+          "reason": "out-damages Hylos without ever entering its range.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio",
+            "mlcounter"
+          ]
+        },
+        {
           "hero_id": "zhuxin",
           "role": "MID",
           "edge_score": 4.36,
@@ -16830,18 +16862,6 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
-          ]
-        },
-        {
-          "hero_id": "valir",
-          "role": "MID",
-          "edge_score": 4.35,
-          "reason": "out-damages Hylos without ever entering its range.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio",
-            "mlcounter"
           ]
         },
         {
@@ -16857,7 +16877,7 @@
         {
           "hero_id": "cici",
           "role": "EXP",
-          "edge_score": 4.23,
+          "edge_score": 4.19,
           "reason": "wins the straight damage trade against Hylos.",
           "confidence": "ranked",
           "sources": [
@@ -16878,7 +16898,7 @@
         {
           "hero_id": "kimmy",
           "role": "MID",
-          "edge_score": 3.92,
+          "edge_score": 3.89,
           "reason": "trades through Hylos with magic damage.",
           "confidence": "ranked",
           "sources": [
@@ -17502,7 +17522,7 @@
         {
           "hero_id": "atlas",
           "role": "ROAM",
-          "edge_score": 3.48,
+          "edge_score": 3.4,
           "reason": "locks Ixia down long enough for the team to answer.",
           "confidence": "ranked",
           "sources": [
@@ -17632,13 +17652,13 @@
           ]
         },
         {
-          "hero_id": "melissa",
+          "hero_id": "brody",
           "role": "GOLD",
-          "edge_score": 3.56,
-          "reason": "closes out fights Melissa tried to survive.",
-          "confidence": "derived",
+          "edge_score": 3.5,
+          "reason": "Ixia wins the matchup against Brody in ranked data.",
+          "confidence": "community",
           "sources": [
-            "mlbbio"
+            "mlcounter"
           ]
         }
       ],
@@ -17700,7 +17720,7 @@
         {
           "hero_id": "lolita",
           "role": "ROAM",
-          "edge_score": 4.71,
+          "edge_score": 4.79,
           "reason": "Lolita's crowd control locks down Jawhead's mobility before they can dive or reset.",
           "confidence": "ranked",
           "sources": [
@@ -18291,8 +18311,19 @@
         {
           "hero_id": "cyclops",
           "role": "MID",
-          "edge_score": 4.47,
+          "edge_score": 4.51,
           "reason": "shapes the fight from range and denies Joy an entry.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
+          "hero_id": "fredrinn",
+          "role": "JUNGLE",
+          "edge_score": 4.23,
+          "reason": "stays on Joy once the trade begins.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -18321,28 +18352,6 @@
           ]
         },
         {
-          "hero_id": "fredrinn",
-          "role": "JUNGLE",
-          "edge_score": 4.11,
-          "reason": "stays on Joy once the trade begins.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "marcel",
-          "role": "ROAM",
-          "edge_score": 4.11,
-          "reason": "Marcel's hard CC pins Joy in place, denying the resets that make Joy slippery.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "brody",
           "role": "GOLD",
           "edge_score": 4.04,
@@ -18363,12 +18372,13 @@
           ]
         },
         {
-          "hero_id": "bruno",
-          "role": "GOLD",
-          "edge_score": 3.8,
-          "reason": "out-trades Joy from attack range once the items land.",
+          "hero_id": "marcel",
+          "role": "ROAM",
+          "edge_score": 3.99,
+          "reason": "Marcel's hard CC pins Joy in place, denying the resets that make Joy slippery.",
           "confidence": "ranked",
           "sources": [
+            "mlbbhub",
             "mlbbio"
           ]
         },
@@ -18380,6 +18390,16 @@
           "confidence": "derived",
           "sources": [
             "mlcounter"
+          ]
+        },
+        {
+          "hero_id": "bruno",
+          "role": "GOLD",
+          "edge_score": 3.72,
+          "reason": "out-trades Joy from attack range once the items land.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
           ]
         },
         {
@@ -18863,6 +18883,17 @@
           ]
         },
         {
+          "hero_id": "wanwan",
+          "role": "GOLD",
+          "edge_score": 3.83,
+          "reason": "out-trades Kadita from attack range once the items land.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "natalia",
           "role": "JUNGLE",
           "edge_score": 3.75,
@@ -18870,17 +18901,6 @@
           "confidence": "community",
           "sources": [
             "mlcounter"
-          ]
-        },
-        {
-          "hero_id": "wanwan",
-          "role": "GOLD",
-          "edge_score": 3.67,
-          "reason": "out-trades Kadita from attack range once the items land.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
           ]
         },
         {
@@ -18896,7 +18916,7 @@
         {
           "hero_id": "zhuxin",
           "role": "MID",
-          "edge_score": 3.55,
+          "edge_score": 3.39,
           "reason": "Zhuxin's hard CC pins Kadita in place, denying the resets that make Kadita slippery.",
           "confidence": "ranked",
           "sources": [
@@ -19430,7 +19450,7 @@
         {
           "hero_id": "zhask",
           "role": "MID",
-          "edge_score": 4.19,
+          "edge_score": 4.15,
           "reason": "runs Kaja down once it disengages.",
           "confidence": "ranked",
           "sources": [
@@ -19461,12 +19481,11 @@
         {
           "hero_id": "yve",
           "role": "MID",
-          "edge_score": 3.51,
-          "reason": "taxes Kaja for every approach with ranged spells.",
+          "edge_score": 3.72,
+          "reason": "Yve wins the matchup against Kaja in ranked data.",
           "confidence": "ranked",
           "sources": [
-            "mlbbhub",
-            "mlbbio"
+            "mlbbhub"
           ]
         },
         {
@@ -19480,9 +19499,20 @@
           ]
         },
         {
+          "hero_id": "marcel",
+          "role": "ROAM",
+          "edge_score": 3.1,
+          "reason": "Marcel's crowd control locks down Kaja's mobility before they can dive or reset.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "angela",
           "role": "ROAM",
-          "edge_score": 3.4,
+          "edge_score": 3.0,
           "reason": "peels the target Kaja came for.",
           "confidence": "ranked",
           "sources": [
@@ -19514,16 +19544,6 @@
           "role": "ROAM",
           "edge_score": 2.5,
           "reason": "Khufra's hard CC pins Kaja in place, denying the resets that make Kaja slippery.",
-          "confidence": "kit",
-          "sources": [
-            "mlbbhub"
-          ]
-        },
-        {
-          "hero_id": "lolita",
-          "role": "ROAM",
-          "edge_score": 2.5,
-          "reason": "Lolita's hard CC pins Kaja in place, denying the resets that make Kaja slippery.",
           "confidence": "kit",
           "sources": [
             "mlbbhub"
@@ -19718,7 +19738,7 @@
         {
           "hero_id": "phoveus",
           "role": "EXP",
-          "edge_score": 3.95,
+          "edge_score": 3.99,
           "reason": "grinds the duel out and heals through Kalea's poke.",
           "confidence": "ranked",
           "sources": [
@@ -19993,7 +20013,7 @@
         {
           "hero_id": "lunox",
           "role": "MID",
-          "edge_score": 4.79,
+          "edge_score": 4.67,
           "reason": "deletes Karina from range before the gap ever closes.",
           "confidence": "ranked",
           "sources": [
@@ -20270,18 +20290,6 @@
           ]
         },
         {
-          "hero_id": "lolita",
-          "role": "ROAM",
-          "edge_score": 4.48,
-          "reason": "Lolita's chain crowd control pins Karrie down in fights.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio",
-            "mlcounter"
-          ]
-        },
-        {
           "hero_id": "argus",
           "role": "EXP",
           "edge_score": 4.43,
@@ -20293,13 +20301,14 @@
           ]
         },
         {
-          "hero_id": "x_borg",
-          "role": "EXP",
-          "edge_score": 4.04,
-          "reason": "X.Borg's burst can delete Karrie before they deal damage in a fight.",
+          "hero_id": "lolita",
+          "role": "ROAM",
+          "edge_score": 4.15,
+          "reason": "Lolita's chain crowd control pins Karrie down in fights.",
           "confidence": "ranked",
           "sources": [
-            "mlbbhub"
+            "mlbbhub",
+            "mlcounter"
           ]
         },
         {
@@ -20333,6 +20342,17 @@
           ]
         },
         {
+          "hero_id": "x_borg",
+          "role": "EXP",
+          "edge_score": 3.79,
+          "reason": "X.Borg's burst can delete Karrie before they deal damage in a fight.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "karina",
           "role": "JUNGLE",
           "edge_score": 3.75,
@@ -20353,22 +20373,21 @@
           ]
         },
         {
-          "hero_id": "natalia",
-          "role": "JUNGLE",
-          "edge_score": 3.55,
-          "reason": "follows Karrie through the escape and finishes the kill.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbio",
-            "mlcounter"
-          ]
-        },
-        {
           "hero_id": "chou",
           "role": "EXP",
           "edge_score": 3.5,
           "reason": "Chou wins the matchup against Karrie in ranked data.",
           "confidence": "community",
+          "sources": [
+            "mlcounter"
+          ]
+        },
+        {
+          "hero_id": "claude",
+          "role": "GOLD",
+          "edge_score": 3.0,
+          "reason": "Claude wins the matchup against Karrie in ranked data.",
+          "confidence": "derived",
           "sources": [
             "mlcounter"
           ]
@@ -20546,7 +20565,7 @@
         {
           "hero_id": "phoveus",
           "role": "EXP",
-          "edge_score": 4.51,
+          "edge_score": 4.55,
           "reason": "grinds the duel out and heals through Khaleed's poke.",
           "confidence": "ranked",
           "sources": [
@@ -20834,6 +20853,17 @@
       "portrait_file": "templates/khufra.png",
       "counters": [
         {
+          "hero_id": "alice",
+          "role": "EXP",
+          "edge_score": 4.83,
+          "reason": "soaks the combo and heals back through Khufra's damage.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "zhuxin",
           "role": "MID",
           "edge_score": 4.83,
@@ -20845,19 +20875,9 @@
           ]
         },
         {
-          "hero_id": "alice",
-          "role": "EXP",
-          "edge_score": 4.76,
-          "reason": "Alice wins the matchup against Khufra in ranked data.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub"
-          ]
-        },
-        {
           "hero_id": "marcel",
           "role": "ROAM",
-          "edge_score": 4.31,
+          "edge_score": 4.35,
           "reason": "interrupts Khufra's combo at the moment it commits.",
           "confidence": "ranked",
           "sources": [
@@ -21408,10 +21428,10 @@
           ]
         },
         {
-          "hero_id": "alucard",
-          "role": "JUNGLE",
-          "edge_score": 4.03,
-          "reason": "stays on Lancelot once the trade begins.",
+          "hero_id": "floryn",
+          "role": "ROAM",
+          "edge_score": 4.07,
+          "reason": "absorbs Lancelot's combo and survives the trade.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -21419,10 +21439,10 @@
           ]
         },
         {
-          "hero_id": "floryn",
-          "role": "ROAM",
-          "edge_score": 3.99,
-          "reason": "absorbs Lancelot's combo and survives the trade.",
+          "hero_id": "alucard",
+          "role": "JUNGLE",
+          "edge_score": 4.03,
+          "reason": "stays on Lancelot once the trade begins.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -21442,7 +21462,7 @@
         {
           "hero_id": "marcel",
           "role": "ROAM",
-          "edge_score": 3.87,
+          "edge_score": 3.83,
           "reason": "Marcel's crowd control locks down Lancelot's mobility before they can dive or reset.",
           "confidence": "ranked",
           "sources": [
@@ -21458,16 +21478,6 @@
           "confidence": "community",
           "sources": [
             "mlcounter"
-          ]
-        },
-        {
-          "hero_id": "estes",
-          "role": "ROAM",
-          "edge_score": 3.64,
-          "reason": "heals the team back through everything Lancelot lands.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbio"
           ]
         },
         {
@@ -21488,6 +21498,16 @@
           "confidence": "derived",
           "sources": [
             "mlcounter"
+          ]
+        },
+        {
+          "hero_id": "cici",
+          "role": "EXP",
+          "edge_score": 3.48,
+          "reason": "grinds the duel out and heals through Lancelot's poke.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
           ]
         },
         {
@@ -21702,10 +21722,10 @@
           ]
         },
         {
-          "hero_id": "harith",
+          "hero_id": "claude",
           "role": "GOLD",
-          "edge_score": 3.91,
-          "reason": "out-damages Lapu-Lapu without ever entering its range.",
+          "edge_score": 3.87,
+          "reason": "out-trades Lapu-Lapu from attack range once the items land.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -21713,10 +21733,10 @@
           ]
         },
         {
-          "hero_id": "claude",
+          "hero_id": "harith",
           "role": "GOLD",
-          "edge_score": 3.87,
-          "reason": "out-trades Lapu-Lapu from attack range once the items land.",
+          "edge_score": 3.75,
+          "reason": "out-damages Lapu-Lapu without ever entering its range.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -21786,7 +21806,7 @@
         {
           "hero_id": "aldous",
           "role": "EXP",
-          "edge_score": 3.23,
+          "edge_score": 3.19,
           "reason": "bursts Lapu-Lapu down inside a single rotation.",
           "confidence": "ranked",
           "sources": [
@@ -21990,7 +22010,7 @@
         {
           "hero_id": "sun",
           "role": "EXP",
-          "edge_score": 4.55,
+          "edge_score": 4.59,
           "reason": "wins the straight damage trade against Layla.",
           "confidence": "ranked",
           "sources": [
@@ -22112,16 +22132,6 @@
           ]
         },
         {
-          "hero_id": "edith",
-          "role": "EXP",
-          "edge_score": 4.04,
-          "reason": "punishes Edith the moment it drops low.",
-          "confidence": "derived",
-          "sources": [
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "yi_sun_shin",
           "role": "JUNGLE",
           "edge_score": 4.0,
@@ -22129,6 +22139,16 @@
           "confidence": "community",
           "sources": [
             "mlcounter"
+          ]
+        },
+        {
+          "hero_id": "edith",
+          "role": "EXP",
+          "edge_score": 3.96,
+          "reason": "punishes Edith the moment it drops low.",
+          "confidence": "derived",
+          "sources": [
+            "mlbbio"
           ]
         },
         {
@@ -22250,7 +22270,7 @@
         {
           "hero_id": "karrie",
           "role": "GOLD",
-          "edge_score": 4.43,
+          "edge_score": 4.39,
           "reason": "closes out fights Leomord tried to survive.",
           "confidence": "ranked",
           "sources": [
@@ -22270,24 +22290,24 @@
           ]
         },
         {
+          "hero_id": "melissa",
+          "role": "GOLD",
+          "edge_score": 4.05,
+          "reason": "punishes Leomord the moment it drops low.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio",
+            "mlcounter"
+          ]
+        },
+        {
           "hero_id": "jawhead",
           "role": "EXP",
           "edge_score": 4.0,
           "reason": "Jawhead wins the matchup against Leomord in ranked data.",
           "confidence": "community",
           "sources": [
-            "mlcounter"
-          ]
-        },
-        {
-          "hero_id": "melissa",
-          "role": "GOLD",
-          "edge_score": 3.94,
-          "reason": "punishes Leomord the moment it drops low.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio",
             "mlcounter"
           ]
         },
@@ -22746,6 +22766,17 @@
           ]
         },
         {
+          "hero_id": "baxia",
+          "role": "JUNGLE",
+          "edge_score": 3.68,
+          "reason": "out-trades Baxia from attack range once the items land.",
+          "confidence": "derived",
+          "sources": [
+            "mlbbio",
+            "mlcounter"
+          ]
+        },
+        {
           "hero_id": "khaleed",
           "role": "ROAM",
           "edge_score": 3.64,
@@ -22753,17 +22784,6 @@
           "confidence": "derived",
           "sources": [
             "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "baxia",
-          "role": "JUNGLE",
-          "edge_score": 3.6,
-          "reason": "out-trades Baxia from attack range once the items land.",
-          "confidence": "derived",
-          "sources": [
-            "mlbbio",
-            "mlcounter"
           ]
         },
         {
@@ -23403,10 +23423,10 @@
       "portrait_file": "templates/lukas.png",
       "counters": [
         {
-          "hero_id": "baxia",
-          "role": "JUNGLE",
-          "edge_score": 4.75,
-          "reason": "out-damages Lukas in a straight trade.",
+          "hero_id": "phoveus",
+          "role": "EXP",
+          "edge_score": 4.63,
+          "reason": "grinds the duel out and heals through Lukas's poke.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -23414,10 +23434,10 @@
           ]
         },
         {
-          "hero_id": "phoveus",
-          "role": "EXP",
-          "edge_score": 4.63,
-          "reason": "wins the straight damage trade against Lukas.",
+          "hero_id": "baxia",
+          "role": "JUNGLE",
+          "edge_score": 4.51,
+          "reason": "out-damages Lukas in a straight trade.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -23427,8 +23447,8 @@
         {
           "hero_id": "balmond",
           "role": "JUNGLE",
-          "edge_score": 4.51,
-          "reason": "grinds the duel out and heals through Lukas's poke.",
+          "edge_score": 4.47,
+          "reason": "wins the straight damage trade against Lukas.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -23448,17 +23468,6 @@
           ]
         },
         {
-          "hero_id": "valentina",
-          "role": "MID",
-          "edge_score": 4.07,
-          "reason": "deletes Lukas from range before the gap ever closes.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "dyrroth",
           "role": "EXP",
           "edge_score": 4.0,
@@ -23466,6 +23475,17 @@
           "confidence": "community",
           "sources": [
             "mlcounter"
+          ]
+        },
+        {
+          "hero_id": "valentina",
+          "role": "MID",
+          "edge_score": 3.99,
+          "reason": "deletes Lukas from range before the gap ever closes.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
           ]
         },
         {
@@ -23696,7 +23716,7 @@
         {
           "hero_id": "saber",
           "role": "JUNGLE",
-          "edge_score": 4.59,
+          "edge_score": 4.63,
           "reason": "cleans up the moment Lunox drops below half.",
           "confidence": "ranked",
           "sources": [
@@ -23998,30 +24018,8 @@
         {
           "hero_id": "joy",
           "role": "JUNGLE",
-          "edge_score": 4.07,
-          "reason": "runs Luo Yi down once it disengages.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "benedetta",
-          "role": "EXP",
-          "edge_score": 4.03,
-          "reason": "Benedetta's burst can delete Luo Yi before they deal damage in a fight.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "helcurt",
-          "role": "JUNGLE",
-          "edge_score": 4.03,
-          "reason": "Helcurt's burst window opens on Luo Yi the moment they step up to deal damage.",
+          "edge_score": 4.11,
+          "reason": "follows Luo Yi through the escape and finishes the kill.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -24059,6 +24057,28 @@
           ]
         },
         {
+          "hero_id": "helcurt",
+          "role": "JUNGLE",
+          "edge_score": 3.99,
+          "reason": "Helcurt's burst window opens on Luo Yi the moment they step up to deal damage.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
+          "hero_id": "benedetta",
+          "role": "EXP",
+          "edge_score": 3.87,
+          "reason": "Benedetta's burst can delete Luo Yi before they deal damage in a fight.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "barats",
           "role": "EXP",
           "edge_score": 3.75,
@@ -24092,7 +24112,7 @@
         {
           "hero_id": "novaria",
           "role": "MID",
-          "edge_score": 3.51,
+          "edge_score": 3.67,
           "reason": "Novaria's burst window opens on Luo Yi the moment they step up to deal damage.",
           "confidence": "ranked",
           "sources": [
@@ -24266,6 +24286,17 @@
       "portrait_file": "templates/lylia.png",
       "counters": [
         {
+          "hero_id": "joy",
+          "role": "JUNGLE",
+          "edge_score": 4.07,
+          "reason": "follows Lylia through the escape and finishes the kill.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "guinevere",
           "role": "EXP",
           "edge_score": 4.0,
@@ -24273,17 +24304,6 @@
           "confidence": "community",
           "sources": [
             "mlcounter"
-          ]
-        },
-        {
-          "hero_id": "joy",
-          "role": "JUNGLE",
-          "edge_score": 3.99,
-          "reason": "follows Lylia through the escape and finishes the kill.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
           ]
         },
         {
@@ -24348,16 +24368,6 @@
           ]
         },
         {
-          "hero_id": "chou",
-          "role": "EXP",
-          "edge_score": 3.4,
-          "reason": "stays on Lylia once the trade begins.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "rafaela",
           "role": "ROAM",
           "edge_score": 3.39,
@@ -24369,10 +24379,10 @@
           ]
         },
         {
-          "hero_id": "natalia",
-          "role": "JUNGLE",
+          "hero_id": "chou",
+          "role": "EXP",
           "edge_score": 3.32,
-          "reason": "cleans up the moment Lylia drops below half.",
+          "reason": "stays on Lylia once the trade begins.",
           "confidence": "ranked",
           "sources": [
             "mlbbio"
@@ -24384,6 +24394,16 @@
           "edge_score": 3.25,
           "reason": "Franco wins the matchup against Lylia in ranked data.",
           "confidence": "community",
+          "sources": [
+            "mlcounter"
+          ]
+        },
+        {
+          "hero_id": "luo_yi",
+          "role": "MID",
+          "edge_score": 3.25,
+          "reason": "Luo Yi wins the matchup against Lylia in ranked data.",
+          "confidence": "derived",
           "sources": [
             "mlcounter"
           ]
@@ -24598,7 +24618,7 @@
         {
           "hero_id": "cyclops",
           "role": "MID",
-          "edge_score": 4.91,
+          "edge_score": 4.87,
           "reason": "shapes the fight from range and denies Marcel an entry.",
           "confidence": "ranked",
           "sources": [
@@ -24844,6 +24864,18 @@
           ]
         },
         {
+          "hero_id": "minsitthar",
+          "role": "EXP",
+          "edge_score": 4.37,
+          "reason": "Minsitthar can chain-stun Martis, cancelling the dashes Martis relies on to get in and out.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio",
+            "mlcounter"
+          ]
+        },
+        {
           "hero_id": "marcel",
           "role": "ROAM",
           "edge_score": 4.35,
@@ -24852,18 +24884,6 @@
           "sources": [
             "mlbbhub",
             "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "minsitthar",
-          "role": "EXP",
-          "edge_score": 4.35,
-          "reason": "Minsitthar can chain-stun Martis, cancelling the dashes Martis relies on to get in and out.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio",
-            "mlcounter"
           ]
         },
         {
@@ -25239,7 +25259,7 @@
         {
           "hero_id": "uranus",
           "role": "EXP",
-          "edge_score": 3.24,
+          "edge_score": 3.16,
           "reason": "soaks the combo and heals back through Masha's damage.",
           "confidence": "ranked",
           "sources": [
@@ -25456,7 +25476,7 @@
         {
           "hero_id": "alucard",
           "role": "JUNGLE",
-          "edge_score": 4.43,
+          "edge_score": 4.39,
           "reason": "stays on Mathilda once the trade begins.",
           "confidence": "ranked",
           "sources": [
@@ -25765,12 +25785,13 @@
           ]
         },
         {
-          "hero_id": "ixia",
-          "role": "GOLD",
-          "edge_score": 3.56,
-          "reason": "closes out fights Melissa tried to survive.",
+          "hero_id": "yi_sun_shin",
+          "role": "JUNGLE",
+          "edge_score": 3.63,
+          "reason": "follows Melissa through the escape and finishes the kill.",
           "confidence": "ranked",
           "sources": [
+            "mlbbhub",
             "mlbbio"
           ]
         },
@@ -25782,17 +25803,6 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
-          ]
-        },
-        {
-          "hero_id": "yi_sun_shin",
-          "role": "JUNGLE",
-          "edge_score": 3.55,
-          "reason": "follows Melissa through the escape and finishes the kill.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
           ]
         },
         {
@@ -25823,6 +25833,16 @@
           "confidence": "community",
           "sources": [
             "mlcounter"
+          ]
+        },
+        {
+          "hero_id": "ixia",
+          "role": "GOLD",
+          "edge_score": 3.16,
+          "reason": "closes out fights Melissa tried to survive.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
           ]
         }
       ],
@@ -26019,7 +26039,7 @@
         {
           "hero_id": "beatrix",
           "role": "GOLD",
-          "edge_score": 4.15,
+          "edge_score": 4.19,
           "reason": "closes out fights Minotaur tried to survive.",
           "confidence": "ranked",
           "sources": [
@@ -26953,13 +26973,13 @@
           ]
         },
         {
-          "hero_id": "karina",
-          "role": "JUNGLE",
-          "edge_score": 3.48,
-          "reason": "cleans up the moment Moskov drops below half.",
-          "confidence": "ranked",
+          "hero_id": "badang",
+          "role": "ROAM",
+          "edge_score": 3.25,
+          "reason": "Badang wins the matchup against Moskov in ranked data.",
+          "confidence": "community",
           "sources": [
-            "mlbbio"
+            "mlcounter"
           ]
         }
       ],
@@ -27607,6 +27627,16 @@
           ]
         },
         {
+          "hero_id": "valir",
+          "role": "MID",
+          "edge_score": 4.44,
+          "reason": "follows Valir through the escape and finishes the kill.",
+          "confidence": "derived",
+          "sources": [
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "gord",
           "role": "MID",
           "edge_score": 4.36,
@@ -27645,16 +27675,6 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
-          ]
-        },
-        {
-          "hero_id": "hanabi",
-          "role": "GOLD",
-          "edge_score": 4.0,
-          "reason": "Natalia wins the matchup against Hanabi in ranked data.",
-          "confidence": "derived",
-          "sources": [
-            "mlcounter"
           ]
         }
       ],
@@ -27704,7 +27724,7 @@
         {
           "hero_id": "baxia",
           "role": "JUNGLE",
-          "edge_score": 4.03,
+          "edge_score": 4.07,
           "reason": "out-damages Natan in a straight trade.",
           "confidence": "ranked",
           "sources": [
@@ -27753,17 +27773,6 @@
           ]
         },
         {
-          "hero_id": "nolan",
-          "role": "JUNGLE",
-          "edge_score": 3.75,
-          "reason": "Nolan blows up Natan in one rotation, punishing Natan's thin health pool.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "saber",
           "role": "JUNGLE",
           "edge_score": 3.75,
@@ -27785,9 +27794,20 @@
           ]
         },
         {
+          "hero_id": "nolan",
+          "role": "JUNGLE",
+          "edge_score": 3.67,
+          "reason": "Nolan blows up Natan in one rotation, punishing Natan's thin health pool.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "lolita",
           "role": "ROAM",
-          "edge_score": 3.59,
+          "edge_score": 3.62,
           "reason": "Lolita's chain crowd control pins Natan down in fights.",
           "confidence": "ranked",
           "sources": [
@@ -28035,14 +28055,23 @@
           ]
         },
         {
-          "hero_id": "jawhead",
-          "role": "EXP",
-          "edge_score": 3.83,
-          "reason": "charges in and denies Nolan the distance it wants.",
+          "hero_id": "hilda",
+          "role": "ROAM",
+          "edge_score": 3.8,
+          "reason": "grinds the duel out and heals through Nolan's poke.",
           "confidence": "ranked",
           "sources": [
-            "mlbbhub",
             "mlbbio"
+          ]
+        },
+        {
+          "hero_id": "jawhead",
+          "role": "EXP",
+          "edge_score": 3.8,
+          "reason": "Jawhead wins the matchup against Nolan in ranked data.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub"
           ]
         },
         {
@@ -28094,17 +28123,6 @@
           "confidence": "ranked",
           "sources": [
             "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "minsitthar",
-          "role": "EXP",
-          "edge_score": 3.03,
-          "reason": "Minsitthar can chain-stun Nolan, cancelling the dashes Nolan relies on to get in and out.",
-          "confidence": "community",
-          "sources": [
-            "mlbbhub",
-            "mlcounter"
           ]
         }
       ],
@@ -28607,6 +28625,16 @@
           ]
         },
         {
+          "hero_id": "chou",
+          "role": "EXP",
+          "edge_score": 4.0,
+          "reason": "Chou wins the matchup against Obsidia in ranked data.",
+          "confidence": "community",
+          "sources": [
+            "mlcounter"
+          ]
+        },
+        {
           "hero_id": "miya",
           "role": "GOLD",
           "edge_score": 3.88,
@@ -28654,16 +28682,6 @@
           "confidence": "community",
           "sources": [
             "mlcounter"
-          ]
-        },
-        {
-          "hero_id": "argus",
-          "role": "EXP",
-          "edge_score": 2.5,
-          "reason": "Argus's burst window opens on Obsidia the moment they step up to deal damage.",
-          "confidence": "kit",
-          "sources": [
-            "mlbbhub"
           ]
         }
       ],
@@ -28749,16 +28767,6 @@
           ]
         },
         {
-          "hero_id": "chou",
-          "role": "EXP",
-          "edge_score": 3.0,
-          "reason": "closes out fights Chou tried to survive.",
-          "confidence": "derived",
-          "sources": [
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "lukas",
           "role": "EXP",
           "edge_score": 3.0,
@@ -28833,6 +28841,17 @@
           ]
         },
         {
+          "hero_id": "alpha",
+          "role": "JUNGLE",
+          "edge_score": 4.31,
+          "reason": "charges in and denies Odette the distance it wants.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "nana",
           "role": "MID",
           "edge_score": 4.31,
@@ -28860,17 +28879,6 @@
           "reason": "locks Odette down long enough for the team to answer.",
           "confidence": "ranked",
           "sources": [
-            "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "alpha",
-          "role": "JUNGLE",
-          "edge_score": 4.07,
-          "reason": "charges in and denies Odette the distance it wants.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
             "mlbbio"
           ]
         },
@@ -29037,20 +29045,20 @@
           ]
         },
         {
+          "hero_id": "khaleed",
+          "role": "ROAM",
+          "edge_score": 2.84,
+          "reason": "taxes Khaleed for every approach with ranged spells.",
+          "confidence": "derived",
+          "sources": [
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "barats",
           "role": "EXP",
           "edge_score": 2.5,
           "reason": "Odette chips Barats from range, winning the lane before Barats gets going.",
-          "confidence": "derived",
-          "sources": [
-            "mlbbhub"
-          ]
-        },
-        {
-          "hero_id": "franco",
-          "role": "ROAM",
-          "edge_score": 2.5,
-          "reason": "Odette chips Franco from range, winning the lane before Franco gets going.",
           "confidence": "derived",
           "sources": [
             "mlbbhub"
@@ -29408,7 +29416,7 @@
         {
           "hero_id": "masha",
           "role": "EXP",
-          "edge_score": 3.87,
+          "edge_score": 3.83,
           "reason": "wins the straight damage trade against Pharsa.",
           "confidence": "ranked",
           "sources": [
@@ -29501,7 +29509,7 @@
         {
           "hero_id": "gloo",
           "role": "ROAM",
-          "edge_score": 3.47,
+          "edge_score": 3.43,
           "reason": "Gloo's sustain outlasts Pharsa's burst and wins extended trades.",
           "confidence": "ranked",
           "sources": [
@@ -30016,17 +30024,6 @@
           ]
         },
         {
-          "hero_id": "alice",
-          "role": "EXP",
-          "edge_score": 4.35,
-          "reason": "Alice's durability lets them tank Popol and Kupa's opener and turn the trade around.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "hanabi",
           "role": "GOLD",
           "edge_score": 4.27,
@@ -30068,6 +30065,17 @@
           ]
         },
         {
+          "hero_id": "alice",
+          "role": "EXP",
+          "edge_score": 3.99,
+          "reason": "Alice's durability lets them tank Popol and Kupa's opener and turn the trade around.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "terizla",
           "role": "EXP",
           "edge_score": 3.8,
@@ -30100,16 +30108,6 @@
           ]
         },
         {
-          "hero_id": "harley",
-          "role": "JUNGLE",
-          "edge_score": 4.04,
-          "reason": "out-trades Harley from attack range once the items land.",
-          "confidence": "derived",
-          "sources": [
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "kimmy",
           "role": "MID",
           "edge_score": 4.0,
@@ -30127,6 +30125,16 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
+          ]
+        },
+        {
+          "hero_id": "chang_e",
+          "role": "MID",
+          "edge_score": 3.96,
+          "reason": "out-trades Chang'e from attack range once the items land.",
+          "confidence": "derived",
+          "sources": [
+            "mlbbio"
           ]
         },
         {
@@ -30160,10 +30168,10 @@
           ]
         },
         {
-          "hero_id": "chang_e",
-          "role": "MID",
+          "hero_id": "harley",
+          "role": "JUNGLE",
           "edge_score": 3.88,
-          "reason": "out-trades Chang'e from attack range once the items land.",
+          "reason": "controls the fight and denies Harley a clean entry.",
           "confidence": "derived",
           "sources": [
             "mlbbio"
@@ -30259,7 +30267,7 @@
         {
           "hero_id": "ixia",
           "role": "GOLD",
-          "edge_score": 4.47,
+          "edge_score": 4.43,
           "reason": "closes out fights Rafaela tried to survive.",
           "confidence": "ranked",
           "sources": [
@@ -30300,17 +30308,6 @@
           ]
         },
         {
-          "hero_id": "silvanna",
-          "role": "EXP",
-          "edge_score": 4.07,
-          "reason": "picks the moment the fight starts, and it is never Rafaela's.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "chip",
           "role": "ROAM",
           "edge_score": 4.04,
@@ -30318,6 +30315,17 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
+          ]
+        },
+        {
+          "hero_id": "silvanna",
+          "role": "EXP",
+          "edge_score": 4.03,
+          "reason": "picks the moment the fight starts, and it is never Rafaela's.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
           ]
         },
         {
@@ -30625,7 +30633,7 @@
         {
           "hero_id": "hirara",
           "role": "JUNGLE",
-          "edge_score": 2.84,
+          "edge_score": 2.92,
           "reason": "follows Roger through the escape and finishes the kill.",
           "confidence": "ranked",
           "sources": [
@@ -30833,6 +30841,16 @@
           ]
         },
         {
+          "hero_id": "balmond",
+          "role": "JUNGLE",
+          "edge_score": 3.64,
+          "reason": "outlasts Ruby through sustained damage.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "aulus",
           "role": "JUNGLE",
           "edge_score": 3.51,
@@ -30840,16 +30858,6 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "balmond",
-          "role": "JUNGLE",
-          "edge_score": 3.48,
-          "reason": "outlasts Ruby through sustained damage.",
-          "confidence": "ranked",
-          "sources": [
             "mlbbio"
           ]
         },
@@ -30886,7 +30894,7 @@
         {
           "hero_id": "lolita",
           "role": "ROAM",
-          "edge_score": 3.24,
+          "edge_score": 3.08,
           "reason": "interrupts Ruby's combo at the moment it commits.",
           "confidence": "ranked",
           "sources": [
@@ -31067,6 +31075,17 @@
           ]
         },
         {
+          "hero_id": "baxia",
+          "role": "JUNGLE",
+          "edge_score": 4.71,
+          "reason": "out-damages Saber in a straight trade.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "sun",
           "role": "EXP",
           "edge_score": 4.6,
@@ -31081,17 +31100,6 @@
           "role": "JUNGLE",
           "edge_score": 4.55,
           "reason": "Balmond heals through Saber's combo and grinds them down in a longer fight.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "baxia",
-          "role": "JUNGLE",
-          "edge_score": 4.55,
-          "reason": "out-damages Saber in a straight trade.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -31350,7 +31358,7 @@
         {
           "hero_id": "chip",
           "role": "ROAM",
-          "edge_score": 4.23,
+          "edge_score": 4.27,
           "reason": "Chip's hard CC pins Selena in place, denying the resets that make Selena slippery.",
           "confidence": "ranked",
           "sources": [
@@ -31361,7 +31369,7 @@
         {
           "hero_id": "popol_and_kupa",
           "role": "JUNGLE",
-          "edge_score": 4.15,
+          "edge_score": 4.11,
           "reason": "out-trades Selena from attack range once the items land.",
           "confidence": "ranked",
           "sources": [
@@ -31639,7 +31647,7 @@
         {
           "hero_id": "edith",
           "role": "EXP",
-          "edge_score": 4.91,
+          "edge_score": 4.95,
           "reason": "walls off the ground Silvanna needs to work.",
           "confidence": "ranked",
           "sources": [
@@ -31927,6 +31935,17 @@
           ]
         },
         {
+          "hero_id": "khufra",
+          "role": "ROAM",
+          "edge_score": 4.03,
+          "reason": "Khufra's hard CC pins Sora in place, denying the resets that make Sora slippery.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "franco",
           "role": "ROAM",
           "edge_score": 4.0,
@@ -31934,17 +31953,6 @@
           "confidence": "community",
           "sources": [
             "mlcounter"
-          ]
-        },
-        {
-          "hero_id": "khufra",
-          "role": "ROAM",
-          "edge_score": 3.95,
-          "reason": "Khufra's hard CC pins Sora in place, denying the resets that make Sora slippery.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
           ]
         },
         {
@@ -32440,7 +32448,7 @@
       "lane_tips": [
         "Sun is weak against CC and AOE skills. Always keep CC to counter Sun’s close combat ability.",
         "Quickly maintain distance with dash, teleport or Flicker skills when Sun gets close.",
-        "You can kill Sun quickly with heroes that deals burst damage.",
+        "You can kill Sun quickly with heroes that deals burst damage. Be sure to seize the moment unexpectedly so that Sun cannot escape or launch a counterattack against you.",
         "Sun is weak in the early game so make good use of this phase. Gank early or ambush Sun so he can’t play his role in the late game.",
         "If you don’t want to take more damage and increase Sun’s healing potential, you should clear out his clones first.",
         "Blade Armor: +80 Physical Defense blunts the physical damage."
@@ -32484,7 +32492,7 @@
         {
           "hero_id": "harith",
           "role": "GOLD",
-          "edge_score": 4.03,
+          "edge_score": 3.95,
           "reason": "out-damages Suyou without ever entering its range.",
           "confidence": "ranked",
           "sources": [
@@ -32514,24 +32522,13 @@
           ]
         },
         {
-          "hero_id": "joy",
-          "role": "JUNGLE",
+          "hero_id": "natan",
+          "role": "GOLD",
           "edge_score": 3.48,
-          "reason": "Joy wins the matchup against Suyou in ranked data.",
+          "reason": "Natan wins the matchup against Suyou in ranked data.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
-          ]
-        },
-        {
-          "hero_id": "natan",
-          "role": "GOLD",
-          "edge_score": 3.47,
-          "reason": "out-trades Suyou from attack range once the items land.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
           ]
         },
         {
@@ -32539,6 +32536,17 @@
           "role": "JUNGLE",
           "edge_score": 3.39,
           "reason": "cuts through Suyou with magic damage before defence matters.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
+          "hero_id": "joy",
+          "role": "JUNGLE",
+          "edge_score": 3.35,
+          "reason": "follows Suyou through the escape and finishes the kill.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -32799,7 +32807,7 @@
         {
           "hero_id": "lesley",
           "role": "GOLD",
-          "edge_score": 3.0,
+          "edge_score": 2.92,
           "reason": "out-trades Terizla from attack range once the items land.",
           "confidence": "ranked",
           "sources": [
@@ -33302,19 +33310,8 @@
         {
           "hero_id": "x_borg",
           "role": "EXP",
-          "edge_score": 4.59,
+          "edge_score": 4.55,
           "reason": "grinds the duel out and heals through Tigreal's poke.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "zetian",
-          "role": "MID",
-          "edge_score": 4.19,
-          "reason": "lands the lockdown from a range Tigreal cannot punish.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -33362,6 +33359,27 @@
           ]
         },
         {
+          "hero_id": "zetian",
+          "role": "MID",
+          "edge_score": 3.99,
+          "reason": "lands the lockdown from a range Tigreal cannot punish.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
+          "hero_id": "aulus",
+          "role": "JUNGLE",
+          "edge_score": 3.96,
+          "reason": "Aulus wins the matchup against Tigreal in ranked data.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub"
+          ]
+        },
+        {
           "hero_id": "valir",
           "role": "MID",
           "edge_score": 3.88,
@@ -33370,17 +33388,6 @@
           "sources": [
             "mlbbhub",
             "mlcounter"
-          ]
-        },
-        {
-          "hero_id": "aulus",
-          "role": "JUNGLE",
-          "edge_score": 3.79,
-          "reason": "charges in and denies Tigreal the distance it wants.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
           ]
         },
         {
@@ -33581,6 +33588,17 @@
           ]
         },
         {
+          "hero_id": "angela",
+          "role": "ROAM",
+          "edge_score": 4.43,
+          "reason": "peels the target Uranus came for.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "joy",
           "role": "JUNGLE",
           "edge_score": 4.36,
@@ -33588,17 +33606,6 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
-          ]
-        },
-        {
-          "hero_id": "angela",
-          "role": "ROAM",
-          "edge_score": 4.35,
-          "reason": "peels the target Uranus came for.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
           ]
         },
         {
@@ -34216,7 +34223,7 @@
         {
           "hero_id": "silvanna",
           "role": "EXP",
-          "edge_score": 3.95,
+          "edge_score": 3.91,
           "reason": "starts the fight first, on its own terms.",
           "confidence": "ranked",
           "sources": [
@@ -34245,16 +34252,6 @@
           ]
         },
         {
-          "hero_id": "marcel",
-          "role": "ROAM",
-          "edge_score": 3.56,
-          "reason": "interrupts Valentina's combo at the moment it commits.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "sun",
           "role": "EXP",
           "edge_score": 3.5,
@@ -34262,6 +34259,16 @@
           "confidence": "community",
           "sources": [
             "mlcounter"
+          ]
+        },
+        {
+          "hero_id": "marcel",
+          "role": "ROAM",
+          "edge_score": 3.48,
+          "reason": "interrupts Valentina's combo at the moment it commits.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
           ]
         }
       ],
@@ -34473,6 +34480,16 @@
           ]
         },
         {
+          "hero_id": "natalia",
+          "role": "JUNGLE",
+          "edge_score": 4.44,
+          "reason": "follows Valir through the escape and finishes the kill.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "lolita",
           "role": "ROAM",
           "edge_score": 4.28,
@@ -34540,16 +34557,6 @@
           "confidence": "derived",
           "sources": [
             "mlcounter"
-          ]
-        },
-        {
-          "hero_id": "kagura",
-          "role": "MID",
-          "edge_score": 3.64,
-          "reason": "Kagura wins the matchup against Valir in ranked data.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub"
           ]
         }
       ],
@@ -34732,7 +34739,7 @@
         {
           "hero_id": "marcel",
           "role": "ROAM",
-          "edge_score": 4.11,
+          "edge_score": 4.15,
           "reason": "interrupts Vexana's combo at the moment it commits.",
           "confidence": "ranked",
           "sources": [
@@ -35002,6 +35009,16 @@
       "portrait_file": "templates/wanwan.png",
       "counters": [
         {
+          "hero_id": "bruno",
+          "role": "GOLD",
+          "edge_score": 5.0,
+          "reason": "Bruno's burst can delete Wanwan before they deal damage in a fight.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub"
+          ]
+        },
+        {
           "hero_id": "phoveus",
           "role": "EXP",
           "edge_score": 5.0,
@@ -35009,17 +35026,6 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub"
-          ]
-        },
-        {
-          "hero_id": "bruno",
-          "role": "GOLD",
-          "edge_score": 4.99,
-          "reason": "Bruno's burst can delete Wanwan before they deal damage in a fight.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
           ]
         },
         {
@@ -35375,7 +35381,7 @@
         {
           "hero_id": "floryn",
           "role": "ROAM",
-          "edge_score": 4.52,
+          "edge_score": 4.36,
           "reason": "peels the target X.Borg came for.",
           "confidence": "ranked",
           "sources": [
@@ -35501,7 +35507,7 @@
         {
           "hero_id": "tigreal",
           "role": "ROAM",
-          "edge_score": 4.59,
+          "edge_score": 4.55,
           "reason": "grinds the duel out and heals through Tigreal's poke.",
           "confidence": "derived",
           "sources": [
@@ -35560,7 +35566,7 @@
         "Using Winter Crown will help you avoid X.Borg’s skills.",
         "To limit X.Borg’s movement, use: Corrosion Scythe, Ice Queen Wand."
       ],
-      "win_rate": 49.8,
+      "win_rate": 49.9,
       "sources": [
         "fandom",
         "mlbbio",
@@ -35898,6 +35904,17 @@
           ]
         },
         {
+          "hero_id": "lolita",
+          "role": "ROAM",
+          "edge_score": 4.03,
+          "reason": "Lolita can chain-stun Yi Sun-shin, cancelling the dashes Yi Sun-shin relies on to get in and out.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "layla",
           "role": "GOLD",
           "edge_score": 4.0,
@@ -35905,17 +35922,6 @@
           "confidence": "derived",
           "sources": [
             "mlcounter"
-          ]
-        },
-        {
-          "hero_id": "lolita",
-          "role": "ROAM",
-          "edge_score": 3.99,
-          "reason": "Lolita can chain-stun Yi Sun-shin, cancelling the dashes Yi Sun-shin relies on to get in and out.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
           ]
         },
         {
@@ -36190,7 +36196,7 @@
         {
           "hero_id": "khaleed",
           "role": "ROAM",
-          "edge_score": 4.15,
+          "edge_score": 4.39,
           "reason": "Khaleed's durability lets them tank Yin's opener and turn the trade around.",
           "confidence": "ranked",
           "sources": [
@@ -36477,10 +36483,10 @@
           ]
         },
         {
-          "hero_id": "cici",
-          "role": "EXP",
-          "edge_score": 3.79,
-          "reason": "grinds the duel out and heals through Yu Zhong's poke.",
+          "hero_id": "wanwan",
+          "role": "GOLD",
+          "edge_score": 3.83,
+          "reason": "out-trades Yu Zhong from attack range once the items land.",
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
@@ -36509,17 +36515,6 @@
           ]
         },
         {
-          "hero_id": "wanwan",
-          "role": "GOLD",
-          "edge_score": 3.71,
-          "reason": "closes out fights Yu Zhong tried to survive.",
-          "confidence": "ranked",
-          "sources": [
-            "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
           "hero_id": "karrie",
           "role": "GOLD",
           "edge_score": 3.56,
@@ -36530,10 +36525,21 @@
           ]
         },
         {
+          "hero_id": "cici",
+          "role": "EXP",
+          "edge_score": 3.47,
+          "reason": "grinds the duel out and heals through Yu Zhong's poke.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbhub",
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "claude",
           "role": "GOLD",
-          "edge_score": 3.48,
-          "reason": "out-trades Yu Zhong from attack range once the items land.",
+          "edge_score": 3.32,
+          "reason": "keeps damage on Yu Zhong all the way through the retreat.",
           "confidence": "ranked",
           "sources": [
             "mlbbio"
@@ -36702,7 +36708,7 @@
         {
           "hero_id": "fanny",
           "role": "JUNGLE",
-          "edge_score": 4.95,
+          "edge_score": 4.83,
           "reason": "follows Yve through the escape and finishes the kill.",
           "confidence": "ranked",
           "sources": [
@@ -36734,7 +36740,7 @@
         {
           "hero_id": "ixia",
           "role": "GOLD",
-          "edge_score": 4.51,
+          "edge_score": 4.55,
           "reason": "closes out fights Yve tried to survive.",
           "confidence": "ranked",
           "sources": [
@@ -36766,7 +36772,7 @@
         {
           "hero_id": "freya",
           "role": "EXP",
-          "edge_score": 4.27,
+          "edge_score": 4.23,
           "reason": "stays on Yve once the trade begins.",
           "confidence": "ranked",
           "sources": [
@@ -37582,7 +37588,7 @@
         {
           "hero_id": "arlott",
           "role": "EXP",
-          "edge_score": 4.15,
+          "edge_score": 4.07,
           "reason": "Arlott's burst can delete Zhuxin before they deal damage in a fight.",
           "confidence": "ranked",
           "sources": [
@@ -37854,6 +37860,16 @@
           ]
         },
         {
+          "hero_id": "eudora",
+          "role": "MID",
+          "edge_score": 4.44,
+          "reason": "shapes the fight from range and denies Zilong an entry.",
+          "confidence": "ranked",
+          "sources": [
+            "mlbbio"
+          ]
+        },
+        {
           "hero_id": "johnson",
           "role": "ROAM",
           "edge_score": 4.44,
@@ -37864,10 +37880,10 @@
           ]
         },
         {
-          "hero_id": "eudora",
-          "role": "MID",
+          "hero_id": "chip",
+          "role": "ROAM",
           "edge_score": 4.36,
-          "reason": "shapes the fight from range and denies Zilong an entry.",
+          "reason": "interrupts Zilong's combo at the moment it commits.",
           "confidence": "ranked",
           "sources": [
             "mlbbio"
@@ -37881,16 +37897,6 @@
           "confidence": "ranked",
           "sources": [
             "mlbbhub",
-            "mlbbio"
-          ]
-        },
-        {
-          "hero_id": "chip",
-          "role": "ROAM",
-          "edge_score": 4.28,
-          "reason": "interrupts Zilong's combo at the moment it commits.",
-          "confidence": "ranked",
-          "sources": [
             "mlbbio"
           ]
         },
