@@ -1,17 +1,19 @@
 {
   "schema_version": 1,
-  "data_version": 1796399942,
-  "generated_at": "2026-12-04T15:59:02+00:00",
+  "data_version": 1796468838,
+  "generated_at": "2026-12-05T11:07:18+00:00",
+  "provenance_id": "mlcounter-tq-2026-com.mlcounter.app",
+  "copyright": "ML Counter © 2026 Tasneem Qureshi (com.mlcounter.app). All rights reserved. Unauthorized cloning or redistribution prohibited.",
   "hero_count": 134,
   "matchups": {
     "url": "https://raw.githubusercontent.com/Tasneem-Qureshi/app-static-data/main/matchups.json",
-    "sha256": "5fffdef225db5e00ad56e76cc1ca46cdf32103d0796b2139d6379f2492631d86",
-    "bytes": 1224980
+    "sha256": "a1b03efd78a9165677be0fdb4b02712b906171a6ea59165a1f9d0fdb820c9786",
+    "bytes": 1225437
   },
   "templates": {
     "url": "https://raw.githubusercontent.com/Tasneem-Qureshi/app-static-data/main/templates.zip",
-    "sha256": "dffe5d79b7de4f8114becb01641ff07a7e3922b6952a09665d0826f9993c2cb8",
-    "bytes": 7136092
+    "sha256": "87e926ab1feffc04d830b99d31f3ebb3e5d597f2556dec4fd147c100379a1ef5",
+    "bytes": 7119108
   },
-  "ed25519_sig": "iq+vgWA+AK5mgBfuTdN/WGdfQrErCAasNfU/EAYvL0p5YMNH9ISRzsbs2ggf9iDuY/ShoFp0s0lu3bRfPysaDw=="
+  "ed25519_sig": "vz5fFk1wXnF2BEkTzazP9H3rkZi2N2VUPKkeA39cJ1BHi/rPmrt4M4nA1GAUGIZNqyyJ2lnwUroX2MTaP/WgCQ=="
 }
