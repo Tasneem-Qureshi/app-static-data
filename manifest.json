@@ -1,17 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T12:55:36+00:00",
-  "data_version": 1798808136,
+  "generated_at": "2027-01-01T13:53:07+00:00",
+  "data_version": 1798811587,
   "hero_count": 134,
   "matchups": {
     "url": "https://mlcounter-app.pages.dev/data/matchups.json",
-    "sha256": "73988847d7b3233c4324d8a5cac9b0a64d45b2e2a17d76a6376eedfe4a15d1ba",
+    "sha256": "6e95ce886b21cd946f8cae85b0694fa6b2e4ca0bcab061a6899599ee6c639ce5",
     "bytes": 1047375
   },
   "templates": {
     "url": "https://mlcounter-app.pages.dev/data/templates.zip",
-    "sha256": "87e926ab1feffc04d830b99d31f3ebb3e5d597f2556dec4fd147c100379a1ef5",
-    "bytes": 7119108
+    "sha256": "f9bbf7c0a5dc57b9cc79ba08c1a8f0b045baf923bfd7b27a84294b3630367f07",
+    "bytes": 10178865
   },
-  "ed25519_sig": "fZeGErYqiW52a8zK9sfopiUnIu12wV0MDcsVlsht2tys2WTmoMFm4+1U+FN3HAkPoP28IOemyXMKH4nQg8KKBg=="
+  "ai_ort": {
+    "url": "https://mlcounter-app.pages.dev/data/ai_bundle_ort.zip",
+    "sha256": "4e0f60aef1dcea800298d71190130b48b8a52b50e860128ed0d5ee0bba70cb90",
+    "bytes": 1405878
+  },
+  "ed25519_sig": "dmFjPl7lTsrn7rKOpA2ytoRJzcrHn4ap6mwU0FxuYGxlnZDYYWDO2mocZ/ry/IiDrWgQ3b6Y5RNDRL7bMvqBAg==",
+  "ed25519_sig_v3": "yeGh4OYEn5mAmKNTrtNVPBFN+sa0yg7FmK3HXv5i70S+NBnNdCGsSbWssxqL0FcMOHvMrNfw2AIxa19jzZEDAQ=="
 }
